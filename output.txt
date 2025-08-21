@@ -1,0 +1,2 @@
+This is the initial content of output.txt.
+You can overwrite or append to this later.
